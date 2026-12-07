@@ -54,8 +54,7 @@
 
 ## 许可与公开边界
 
-- 龙娘二创：竹月 Luno（[@竹竿瞎叨叨](https://space.bilibili.com/151228)）。
-- 角色原型：[@ZipZipPipe](https://space.bilibili.com/4168597)。
+- 龙娘二创：竹月 Luno（[@竹月Luno](https://space.bilibili.com/151228)）。
 - 角色衍生部分按 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans) 署名、非商业、相同方式共享。
 - 该许可仅适用于角色衍生部分，不自动涵盖第三方角色原型、软件代码、音乐或其他权利内容；本作品与 OpenAI 官方无关。
 
